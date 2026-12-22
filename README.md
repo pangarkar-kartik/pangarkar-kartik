@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/pangarkar-kartik">
-    <img src="https://komarev.com/ghpvc/?username=pangarkar-kartik&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=pangarkar-kartik&label=Profile%20Views&color=0e75b6&style=flat"/>
   </a>
 </p>
 
